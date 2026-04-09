@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+  }
+  
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Card */
+  .card {
+    background: white;
+    padding: 30px;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  /* Inputs */
+  .card input, .card select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+  }
+  
+  /* Button */
+  .card button {
+    width: 100%;
+    padding: 10px;
+    background: #4facfe;
+    color: white;
+    border: none;
+  }
+  
+  /* Link */
+  .link {
+    margin-top: 10px;
+    color: blue;
+    cursor: pointer;
+  }
+  
+  /* Dashboard */
+  .dashboard {
+    padding: 20px;
+  }
+  
+  /* Jobs */
+  .job-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+  
+  .job-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+  }
